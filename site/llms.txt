@@ -1,9 +1,0 @@
-# Barra Mac
-
-Três apps gratuitos e de código aberto (MIT) para a barra de menu do macOS 26 ou mais novo, Apple Silicon, feitos por Mikael David.
-
-- Pulso: CPU, memória, GPU, disco e processos agrupados por app.
-- Gaveta: guarda ícones da barra de menu numa seta perto do relógio.
-- Baú: copia fotos e vídeos do Mac para um servidor Immich 4.
-
-Código e downloads: https://github.com/MikaelDDavidd/barra-mac
